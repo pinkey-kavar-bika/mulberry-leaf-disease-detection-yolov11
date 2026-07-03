@@ -1,0 +1,39 @@
+# YOLOv11 Configuration for Mulberry Leaf Health Classification
+# Task 2: Classify Mulberry leaf as Healthy or Unhealthy
+
+# Dataset paths (will be updated by prepare_data.py)
+path: ../datasets/health_classification
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: unhealthy
+  1: healthy
+
+# Training parameters
+# These can be overridden in training script
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

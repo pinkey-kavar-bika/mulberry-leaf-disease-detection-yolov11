@@ -1,0 +1,39 @@
+# YOLOv11 Configuration for Mulberry Leaf Detection
+# Task 1: Detect if leaf is Mulberry or Not Mulberry
+
+# Dataset paths (will be updated by prepare_data.py)
+path: ../datasets/mulberry_detection
+train: images/train
+val: images/val
+test: images/test
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: not_mulberry
+  1: mulberry
+
+# Training parameters
+# These can be overridden in training script
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

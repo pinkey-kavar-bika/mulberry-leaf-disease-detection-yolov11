@@ -1,0 +1,146 @@
+================================================================================
+    MULBERRY LEAF DETECTION PROJECT - HOW TO RUN ON YOUR LAPTOP
+================================================================================
+
+STEP 1: COPY PROJECT TO YOUR LAPTOP
+------------------------------------
+1. Insert the pendrive into your laptop
+2. Copy the entire "mulberry_project" folder from pendrive
+3. Paste it anywhere on your laptop (Desktop, Documents, etc.)
+   Example: C:\Users\YourName\Desktop\mulberry_project
+
+
+STEP 2: CHECK IF PYTHON IS INSTALLED
+-------------------------------------
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+4. In the command window, type: python --version
+5. Press Enter
+
+   - If you see "Python 3.x.x" → Python is installed! Go to STEP 3
+   - If you see "Python is not recognized" → You need to install Python first
+
+   TO INSTALL PYTHON:
+   - Go to: https://www.python.org/downloads/
+   - Download Python 3.8 or higher
+   - During installation, CHECK "Add Python to PATH"
+   - Click "Install Now"
+   - Restart your computer after installation
+
+
+STEP 3: INSTALL PROJECT DEPENDENCIES
+------------------------------------
+1. Open Command Prompt (Windows Key + R, type: cmd)
+2. Navigate to the project folder:
+   
+   Type: cd C:\Users\YourName\Desktop\mulberry_project
+   (Replace with your actual folder path)
+
+3. Install required packages:
+   
+   Type: pip install -r requirements.txt
+   
+   Press Enter and wait for installation (takes 5-10 minutes)
+
+
+STEP 4: CHECK IF MODELS ARE READY
+----------------------------------
+1. In the same command window, type:
+   
+   python -c "from pathlib import Path; print('Mulberry:', Path('models/mulberry_detection/weights/best.pt').exists()); print('Health:', Path('models/health_classification/weights/best.pt').exists())"
+   
+2. If both show "True" → Models are ready! Go to STEP 5
+3. If any shows "False" → You need to train models first (see STEP 6)
+
+
+STEP 5: RUN THE WEB APPLICATION
+---------------------------------
+1. In the command window, type:
+   
+   python app.py
+   
+2. Wait for the message: "Running on local URL: http://127.0.0.1:7860"
+3. Open your web browser (Chrome, Edge, Firefox)
+4. Go to: http://127.0.0.1:7860
+5. Upload a leaf image and click "Analyze Leaf"
+6. See the results!
+
+
+STEP 6: IF MODELS ARE NOT TRAINED (OPTIONAL)
+---------------------------------------------
+If models are missing, you need to train them first:
+
+1. Prepare the dataset:
+   
+   python scripts/prepare_data.py
+
+2. Train mulberry detection model:
+   
+   python scripts/train_mulberry_detection.py
+   (Takes 2-4 hours on CPU)
+
+3. Train health classification model:
+   
+   python scripts/train_health_classification.py
+   (Takes 2-3 hours on CPU)
+
+4. After training completes, go back to STEP 5
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "pip is not recognized"
+Solution: Python is not installed or not in PATH. Install Python from python.org
+
+Problem: "Module not found"
+Solution: Run: pip install -r requirements.txt
+
+Problem: "Port 7860 already in use"
+Solution: Close other applications using that port, or change port in app.py
+
+Problem: "CUDA out of memory"
+Solution: Training will use CPU instead (slower but works)
+
+Problem: Models not found
+Solution: The models folder might not be included. Check if models/ folder exists.
+          If missing, you need to train models (STEP 6)
+
+
+================================================================================
+QUICK START (IF MODELS ARE ALREADY TRAINED)
+================================================================================
+
+1. Copy project folder from pendrive to laptop
+2. Open Command Prompt
+3. Navigate to project: cd path\to\mulberry_project
+4. Install dependencies: pip install -r requirements.txt
+5. Run app: python app.py
+6. Open browser: http://127.0.0.1:7860
+
+That's it!
+
+
+================================================================================
+CONTACT & SUPPORT
+================================================================================
+
+If you face any issues:
+1. Check if Python is installed: python --version
+2. Check if dependencies are installed: pip list
+3. Make sure you're in the correct folder
+4. Read the README.md file for more details
+
+
+================================================================================
+
+
+
+
+
+
+
+
+

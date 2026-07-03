@@ -1,0 +1,35 @@
+# Dataset
+datasets/
+raw_data/
+
+# YOLO outputs
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Virtual environments
+venv/
+.env
+
+# Temporary files
+*.log
+*.tmp
+
+# Large model checkpoints
+best.pt
+last.pt
+
+# Model outputs
+models/**/weights/
+models/**/train*/
+models/**/val*/
+
+# Training result images
+models/mulberry_detection/*.jpg
+models/mulberry_detection/*.png
+models/mulberry_detection/*.csv
